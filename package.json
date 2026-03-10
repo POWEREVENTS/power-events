@@ -1,21 +1,23 @@
 {
-  "name": "events",
-  "version": "3.3.0",
+  "name": "power-events",
+  "version": "2.1.4",
   "description": "Node's event emitter for all engines.",
   "keywords": [
     "events",
+    "power",
+    "power-events",
     "eventEmitter",
     "eventDispatcher",
     "listeners"
   ],
-  "author": "Irakli Gozalishvili <rfobic@gmail.com> (http://jeditoolkit.com)",
+  "author": "Joseph Jordan <joseph.jordan93@outlook.com>",
   "repository": {
     "type": "git",
-    "url": "git://github.com/browserify/events.git",
-    "web": "https://github.com/browserify/events"
+    "url": "git://github.com/POWEREVENTS/power-events.git",
+    "web": "https://github.com/POWEREVENTS/power-events#"
   },
   "bugs": {
-    "url": "http://github.com/browserify/events/issues/"
+    "url": "https://github.com/POWEREVENTS/power-events/issues/"
   },
   "main": "./events.js",
   "engines": {
